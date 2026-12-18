@@ -10,7 +10,7 @@ attacks: [MAS-ATTACK-0047, MAS-ATTACK-0059]
 mappings:
   masvs-v1: [MSTG-PLATFORM-2]
   masvs-v2: [MASVS-CODE-4]
-  cwe: [20, 22, 73, 89, 116, 345, 348, 349, 502, 611, 924]
+  cwe: [20, 22, 73, 89, 116, 345, 348, 349, 502, 611, 924, 1427]
   android-risks:
   - path-traversal
   - zip-path-traversal
